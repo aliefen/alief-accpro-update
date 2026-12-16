@@ -1,15 +1,18 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.10",
- "file": "ALIEF_ACCPRO_Setup_1.2.10.exe",
- "sha256": "9d16443252615dac0fec0fff5e9959ee39b25efc3f47d51f101b847766daf67d",
- "size": 48126702,
- "date": "2026-11-25",
+ "version": "1.2.11",
+ "file": "ALIEF_ACCPRO_Setup_1.2.11.exe",
+ "sha256": "87f1310d0dbc5af36477f19a57d0e99f61d3fc0fd5bf223cfb83b5551359e9b0",
+ "size": 49746908,
+ "date": "2026-12-16",
  "notes": [
-  "Kop surat semua dokumen (quotation, invoice, statement, laporan): Bidang usaha dicetak lebih besar daripada alamat",
-  "Kop surat: Alamat baris 1, baris 2 dan baris 3 dicetak ke bawah (satu baris masing-masing), tidak lagi digabung dalam satu baris"
+  "SDM: menu baru Calon Karyawan - data pelamar, CV & pengalaman, pendidikan, lampiran, penilaian interview terstruktur (8 kriteria berbobot, beberapa penilai), tes praktik, skor & grade otomatis, saran tindak lanjut, profil PDF dan form interview",
+  "SDM: panduan memperoleh bibit karyawan unggul (bisa dicetak PDF)",
+  "SDM: perjanjian kerja PKWT / PKWTT sesuai UU 27/2026 dengan pemeriksaan otomatis (batas waktu, perpanjangan, masa percobaan, upah minimum, pencatatan), bahasa Indonesia atau dwibahasa, paraf & meterai",
+  "SDM: paklaring (surat keterangan kerja) otomatis dalam bahasa Indonesia dan Inggris",
+  "SDM: menu Kontrak & Paklaring - daftar perjanjian, perpanjangan, status pencatatan, peringatan kontrak berakhir 30 hari"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.10.exe",
- "signature": "OXYEfRkuNimRDC7t3dox9Racn3vRMMprzlvDJmJlVnRPDwtDeWi0SwD5YXDIp3RaPobCgYIEv9a2McfJZNYqBQ=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.11.exe",
+ "signature": "Rivfgf2hn2pbjzXnAEUKumJiX3h2aHylfAuam8n2p6OzjQbOClzDd8eL97M3X98YYdAZmh/h8Ym9kqeJD/MTBQ=="
 }

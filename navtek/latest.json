@@ -1,15 +1,18 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.0.12",
- "file": "NAVTEK_ACCPRO_Setup_1.0.12.exe",
- "sha256": "40a2a04aa95b7530ac1a4f506677681a8a09b1305af5e89159ddea82b1e65481",
- "size": 48682006,
- "date": "2026-11-25",
+ "version": "1.0.13",
+ "file": "NAVTEK_ACCPRO_Setup_1.0.13.exe",
+ "sha256": "bc8a1bc1597843a6c3c461873ae87b3afc8b9d4cbbd319c48dd521c216275534",
+ "size": 50242232,
+ "date": "2026-12-16",
  "notes": [
-  "Kop surat semua dokumen (quotation, invoice, statement, laporan): Bidang usaha dicetak lebih besar daripada alamat",
-  "Kop surat: Alamat baris 1, baris 2 dan baris 3 dicetak ke bawah (satu baris masing-masing), tidak lagi digabung dalam satu baris"
+  "SDM: menu baru Calon Karyawan - data pelamar, CV & pengalaman, pendidikan, lampiran, penilaian interview terstruktur (8 kriteria berbobot, beberapa penilai), tes praktik, skor & grade otomatis, saran tindak lanjut, profil PDF dan form interview",
+  "SDM: panduan memperoleh bibit karyawan unggul (bisa dicetak PDF)",
+  "SDM: perjanjian kerja PKWT / PKWTT sesuai UU 27/2026 dengan pemeriksaan otomatis (batas waktu, perpanjangan, masa percobaan, upah minimum, pencatatan), bahasa Indonesia atau dwibahasa, paraf & meterai",
+  "SDM: paklaring (surat keterangan kerja) otomatis dalam bahasa Indonesia dan Inggris",
+  "SDM: menu Kontrak & Paklaring - daftar perjanjian, perpanjangan, status pencatatan, peringatan kontrak berakhir 30 hari"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.12.exe",
- "signature": "MUylRoolTW9QFR1/UIZJTYBvclJALRR5OZWFiu9zHawgVH5AgwT4VEsvft2zQzKKBJsALk+t5JxtQGtJ91xoCw=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.13.exe",
+ "signature": "TYVSjHRKKmF5nNJWnhjG7VBFc7/0KmmmWzbOTgTeYQEmty/zNFyH2A+up/JnrAxFzZ6fwn3Vt/CPNV6LujpcDw=="
 }
