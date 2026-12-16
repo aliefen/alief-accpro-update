@@ -1,18 +1,18 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.11",
- "file": "ALIEF_ACCPRO_Setup_1.2.11.exe",
- "sha256": "87f1310d0dbc5af36477f19a57d0e99f61d3fc0fd5bf223cfb83b5551359e9b0",
- "size": 49746908,
+ "version": "1.2.12",
+ "file": "ALIEF_ACCPRO_Setup_1.2.12.exe",
+ "sha256": "59b8eb35a659e0b024170c39931bb3ee77d8d56b65cc088e77fe909b51abb5c6",
+ "size": 50288900,
  "date": "2026-12-16",
  "notes": [
-  "SDM: menu baru Calon Karyawan - data pelamar, CV & pengalaman, pendidikan, lampiran, penilaian interview terstruktur (8 kriteria berbobot, beberapa penilai), tes praktik, skor & grade otomatis, saran tindak lanjut, profil PDF dan form interview",
-  "SDM: panduan memperoleh bibit karyawan unggul (bisa dicetak PDF)",
-  "SDM: perjanjian kerja PKWT / PKWTT sesuai UU 27/2026 dengan pemeriksaan otomatis (batas waktu, perpanjangan, masa percobaan, upah minimum, pencatatan), bahasa Indonesia atau dwibahasa, paraf & meterai",
-  "SDM: paklaring (surat keterangan kerja) otomatis dalam bahasa Indonesia dan Inggris",
-  "SDM: menu Kontrak & Paklaring - daftar perjanjian, perpanjangan, status pencatatan, peringatan kontrak berakhir 30 hari"
+  "Data karyawan: formulir lengkap sesuai peraturan, disusun ulang menjadi 6 tab (data pribadi, alamat & kontak darurat, keluarga & tanggungan, kepegawaian, gaji-pajak-BPJS, dokumen-K3-lampiran)",
+  "Data karyawan: identitas KTP, NIK/NPWP 16 digit, No. KK, agama, status perkawinan, golongan darah, alamat KTP terinci & domisili, kontak darurat, anggota keluarga untuk BPJS & PTKP, nomor BPJS Kesehatan/KPJ, SIM, paspor, MCU, sertifikat K3, persetujuan data pribadi, lampiran scan dokumen",
+  "Data karyawan: bilah kelengkapan data, saran status PTKP dari data keluarga, pemeriksaan format NIK/KK/BPJS/email, biodata PDF untuk ditandatangani karyawan",
+  "Perjanjian kerja memakai alamat KTP lengkap; panel para pihak sama tinggi",
+  "Versi sebelumnya (1.2.11 / 1.0.13): Calon Karyawan, perjanjian kerja UU 27/2026, paklaring dua bahasa"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.11.exe",
- "signature": "Rivfgf2hn2pbjzXnAEUKumJiX3h2aHylfAuam8n2p6OzjQbOClzDd8eL97M3X98YYdAZmh/h8Ym9kqeJD/MTBQ=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.12.exe",
+ "signature": "13SX5UjjL+jY7k/htdEQMowU1sxvmdKRSLufPB34dZkx78fZ7YShd1R2gvSEwM5X6tEAr04TW5iwCzgbvrg6DQ=="
 }
