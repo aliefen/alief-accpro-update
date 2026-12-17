@@ -1,18 +1,19 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.0.14",
- "file": "NAVTEK_ACCPRO_Setup_1.0.14.exe",
- "sha256": "249cbb6aa0b664cc0a4e69449c617683d6933813e3147e8bcc7a076a5e992059",
- "size": 50813372,
- "date": "2026-12-16",
+ "version": "1.0.15",
+ "file": "NAVTEK_ACCPRO_Setup_1.0.15.exe",
+ "sha256": "7afbf800fc44271d1402bfd32e53cc21074236b97033bd642b3ed1b219f2223c",
+ "size": 52076498,
+ "date": "2026-12-17",
  "notes": [
-  "Data karyawan: formulir lengkap sesuai peraturan, disusun ulang menjadi 6 tab (data pribadi, alamat & kontak darurat, keluarga & tanggungan, kepegawaian, gaji-pajak-BPJS, dokumen-K3-lampiran)",
-  "Data karyawan: identitas KTP, NIK/NPWP 16 digit, No. KK, agama, status perkawinan, golongan darah, alamat KTP terinci & domisili, kontak darurat, anggota keluarga untuk BPJS & PTKP, nomor BPJS Kesehatan/KPJ, SIM, paspor, MCU, sertifikat K3, persetujuan data pribadi, lampiran scan dokumen",
-  "Data karyawan: bilah kelengkapan data, saran status PTKP dari data keluarga, pemeriksaan format NIK/KK/BPJS/email, biodata PDF untuk ditandatangani karyawan",
-  "Perjanjian kerja memakai alamat KTP lengkap; panel para pihak sama tinggi",
-  "Versi sebelumnya (1.2.11 / 1.0.13): Calon Karyawan, perjanjian kerja UU 27/2026, paklaring dua bahasa"
+  "Menu baru Cuti Karyawan: saldo / jatah cuti tahunan per karyawan (min. 12 hari kerja setelah 12 bulan, UU 27/2026 Pasal 118), istirahat panjang 30 hari setiap 5 tahun, nilai sisa cuti",
+  "Formulir permohonan cuti: semua jenis cuti & izin berbayar (tahunan, sakit, haid, melahirkan, keguguran, pendampingan, menikah, duka, ibadah, dll.), hitung hari kerja otomatis tanpa libur & cuti bersama, pemeriksaan hak & saldo, setujui / tolak / batalkan, formulir PDF, kartu cuti",
+  "Cuti yang disetujui otomatis tercatat di time sheet (CUTI / SAKIT / IZIN)",
+  "Pencairan sisa cuti: uang penggantian hak saat berakhir kerja (PP 35/2021) dengan upah sehari / 25 atau / 21 (PP 36/2021), bisa langsung masuk penyesuaian gaji, PDF perhitungan",
+  "Kebijakan cuti perusahaan, hari libur nasional & cuti bersama 2027 (SKB 3 Menteri), ketentuan cuti yang dapat dicetak; tombol Cuti di halaman Karyawan",
+  "Perbaikan: lampiran pada karyawan / pelamar baru kini tersimpan saat pertama kali disimpan"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.14.exe",
- "signature": "AJTxVuE5uK2+lWkLXgsYhGIFFZH5uSqN65aFR92JZkh0rIYROfcpz4jZqfWjOR12WEBvG/cgfUY+kh2FirqJBA=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.15.exe",
+ "signature": "zhaUNvM7cvb1oPRh/7yeJZJW5y7Ouo8KoaeU8I8BJOlJGZyQymPcXcU9LkNr+H+Wmgk39kodhlxuY1ni+sd2AA=="
 }

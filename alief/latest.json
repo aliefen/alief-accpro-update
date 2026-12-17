@@ -1,18 +1,19 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.12",
- "file": "ALIEF_ACCPRO_Setup_1.2.12.exe",
- "sha256": "59b8eb35a659e0b024170c39931bb3ee77d8d56b65cc088e77fe909b51abb5c6",
- "size": 50288900,
- "date": "2026-12-16",
+ "version": "1.2.13",
+ "file": "ALIEF_ACCPRO_Setup_1.2.13.exe",
+ "sha256": "55232d2147572ba208abf92d4485bdb9998153bff2ac102276fba72d96f0e807",
+ "size": 51501822,
+ "date": "2026-12-17",
  "notes": [
-  "Data karyawan: formulir lengkap sesuai peraturan, disusun ulang menjadi 6 tab (data pribadi, alamat & kontak darurat, keluarga & tanggungan, kepegawaian, gaji-pajak-BPJS, dokumen-K3-lampiran)",
-  "Data karyawan: identitas KTP, NIK/NPWP 16 digit, No. KK, agama, status perkawinan, golongan darah, alamat KTP terinci & domisili, kontak darurat, anggota keluarga untuk BPJS & PTKP, nomor BPJS Kesehatan/KPJ, SIM, paspor, MCU, sertifikat K3, persetujuan data pribadi, lampiran scan dokumen",
-  "Data karyawan: bilah kelengkapan data, saran status PTKP dari data keluarga, pemeriksaan format NIK/KK/BPJS/email, biodata PDF untuk ditandatangani karyawan",
-  "Perjanjian kerja memakai alamat KTP lengkap; panel para pihak sama tinggi",
-  "Versi sebelumnya (1.2.11 / 1.0.13): Calon Karyawan, perjanjian kerja UU 27/2026, paklaring dua bahasa"
+  "Menu baru Cuti Karyawan: saldo / jatah cuti tahunan per karyawan (min. 12 hari kerja setelah 12 bulan, UU 27/2026 Pasal 118), istirahat panjang 30 hari setiap 5 tahun, nilai sisa cuti",
+  "Formulir permohonan cuti: semua jenis cuti & izin berbayar (tahunan, sakit, haid, melahirkan, keguguran, pendampingan, menikah, duka, ibadah, dll.), hitung hari kerja otomatis tanpa libur & cuti bersama, pemeriksaan hak & saldo, setujui / tolak / batalkan, formulir PDF, kartu cuti",
+  "Cuti yang disetujui otomatis tercatat di time sheet (CUTI / SAKIT / IZIN)",
+  "Pencairan sisa cuti: uang penggantian hak saat berakhir kerja (PP 35/2021) dengan upah sehari / 25 atau / 21 (PP 36/2021), bisa langsung masuk penyesuaian gaji, PDF perhitungan",
+  "Kebijakan cuti perusahaan, hari libur nasional & cuti bersama 2027 (SKB 3 Menteri), ketentuan cuti yang dapat dicetak; tombol Cuti di halaman Karyawan",
+  "Perbaikan: lampiran pada karyawan / pelamar baru kini tersimpan saat pertama kali disimpan"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.12.exe",
- "signature": "13SX5UjjL+jY7k/htdEQMowU1sxvmdKRSLufPB34dZkx78fZ7YShd1R2gvSEwM5X6tEAr04TW5iwCzgbvrg6DQ=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.13.exe",
+ "signature": "gA58ztGhHhiUJVsJhVzRFfXIxpGThthRtOF/5WDqERLyOu5EiFBdxbeOFcFvhWOF0tW235h01FVH7trKybnNAQ=="
 }
