@@ -1,19 +1,15 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.14",
- "file": "ALIEF_ACCPRO_Setup_1.2.14.exe",
- "sha256": "43fd05b4cf3813c302c71e3e220dfdeab2631b34f4ff4a13e4d01d9bbf4e1f1d",
- "size": 52324177,
+ "version": "1.2.15",
+ "file": "ALIEF_ACCPRO_Setup_1.2.15.exe",
+ "sha256": "ecc8dd215ac77c375daa8a2c2e8ca6402ec07789bc62d95776680ea392dd1a3c",
+ "size": 52348224,
  "date": "2026-12-17",
  "notes": [
-  "Menu baru Absensi Online: karyawan absen masuk / pulang, mengajukan cuti dan mengisi laporan harian dari HP atau PC lewat aplikasi Alief Drive (ikon ABSEN), tanpa program akuntansi",
-  "Setiap karyawan hanya melihat datanya sendiri: time sheet, pengajuan & status cuti, sisa cuti yang dapat diambil; PIN pribadi, satu akun satu HP, terkunci 15 menit setelah 5x PIN salah",
-  "Semua kiriman diperiksa HRD: Terima / Terima semua absen valid / Tolak; absen masuk ke time sheet, pengajuan cuti masuk ke menu Cuti Karyawan",
-  "Kartu akses PDF (PIN awal + kode QR), reset perangkat, aktif / nonaktif akses; opsi wajib GPS, foto selfie dan lokasi kerja (radius)",
-  "Data terbaru dikirim ke HP karyawan otomatis setiap 10 menit lewat folder Google Drive",
-  "Panduan bab 15.7 Absensi online"
+  "Absensi online kini menyatu di aplikasi Alief Drive sebagai tab Absensi (HP Android, PC, iPhone) - tanpa aplikasi / ikon terpisah",
+  "Petunjuk pemasangan di Absensi Online > Pengaturan dan panduan bab 15.7 diperbarui (Absensi v1.1: baris pertama fungsi doGet)"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.14.exe",
- "signature": "P/4QSZ1HvmrQQ221464MjmsIUogpdPYDvjUkZDwlq3jthIy9d6QoDZnhsyJv4SJW5XmzCgkxZ9z6Zkk1g9QVBw=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.15.exe",
+ "signature": "ZbfKMH3gpvNgabN/aZ5Q+UsjET1HFQwe3v7ZHxVN76rMnGG5aKZfNFNqpcSQ/okX9EJCFi7OYwjIYYgzL2qMAg=="
 }

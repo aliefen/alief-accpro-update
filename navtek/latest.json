@@ -1,19 +1,15 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.0.16",
- "file": "NAVTEK_ACCPRO_Setup_1.0.16.exe",
- "sha256": "39daf73a40e088678b42080edf8d27724d54817aae9dbc395bc7466b61538e32",
- "size": 52943248,
+ "version": "1.0.17",
+ "file": "NAVTEK_ACCPRO_Setup_1.0.17.exe",
+ "sha256": "663deceb2f1e54b0662f49ff5d7e715a6345eb5f1b97bd97fa6778450df7122b",
+ "size": 52957459,
  "date": "2026-12-17",
  "notes": [
-  "Menu baru Absensi Online: karyawan absen masuk / pulang, mengajukan cuti dan mengisi laporan harian dari HP atau PC lewat aplikasi Alief Drive (ikon ABSEN), tanpa program akuntansi",
-  "Setiap karyawan hanya melihat datanya sendiri: time sheet, pengajuan & status cuti, sisa cuti yang dapat diambil; PIN pribadi, satu akun satu HP, terkunci 15 menit setelah 5x PIN salah",
-  "Semua kiriman diperiksa HRD: Terima / Terima semua absen valid / Tolak; absen masuk ke time sheet, pengajuan cuti masuk ke menu Cuti Karyawan",
-  "Kartu akses PDF (PIN awal + kode QR), reset perangkat, aktif / nonaktif akses; opsi wajib GPS, foto selfie dan lokasi kerja (radius)",
-  "Data terbaru dikirim ke HP karyawan otomatis setiap 10 menit lewat folder Google Drive",
-  "Panduan bab 15.7 Absensi online"
+  "Absensi online kini menyatu di aplikasi Alief Drive sebagai tab Absensi (HP Android, PC, iPhone) - tanpa aplikasi / ikon terpisah",
+  "Petunjuk pemasangan di Absensi Online > Pengaturan dan panduan bab 15.7 diperbarui (Absensi v1.1: baris pertama fungsi doGet)"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.16.exe",
- "signature": "qLpgni+vsdiQO7Bigbu1X3CzYh+YVlc4TvqlrYiYHKWtqOKkmMAD2kWgcGZooGhTzTU+VtFO1aNBQEuTdkWNCA=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.17.exe",
+ "signature": "/J/vT4KcleS5jpj3ndp9WR4pkBsrZ6+TD2wgLW3tuBYnXGAgapkUgP1JAdvdfkQQLmYAzwLa/HEkuK4SVpsyCw=="
 }
