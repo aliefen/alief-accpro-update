@@ -1,19 +1,19 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.13",
- "file": "ALIEF_ACCPRO_Setup_1.2.13.exe",
- "sha256": "55232d2147572ba208abf92d4485bdb9998153bff2ac102276fba72d96f0e807",
- "size": 51501822,
+ "version": "1.2.14",
+ "file": "ALIEF_ACCPRO_Setup_1.2.14.exe",
+ "sha256": "43fd05b4cf3813c302c71e3e220dfdeab2631b34f4ff4a13e4d01d9bbf4e1f1d",
+ "size": 52324177,
  "date": "2026-12-17",
  "notes": [
-  "Menu baru Cuti Karyawan: saldo / jatah cuti tahunan per karyawan (min. 12 hari kerja setelah 12 bulan, UU 27/2026 Pasal 118), istirahat panjang 30 hari setiap 5 tahun, nilai sisa cuti",
-  "Formulir permohonan cuti: semua jenis cuti & izin berbayar (tahunan, sakit, haid, melahirkan, keguguran, pendampingan, menikah, duka, ibadah, dll.), hitung hari kerja otomatis tanpa libur & cuti bersama, pemeriksaan hak & saldo, setujui / tolak / batalkan, formulir PDF, kartu cuti",
-  "Cuti yang disetujui otomatis tercatat di time sheet (CUTI / SAKIT / IZIN)",
-  "Pencairan sisa cuti: uang penggantian hak saat berakhir kerja (PP 35/2021) dengan upah sehari / 25 atau / 21 (PP 36/2021), bisa langsung masuk penyesuaian gaji, PDF perhitungan",
-  "Kebijakan cuti perusahaan, hari libur nasional & cuti bersama 2027 (SKB 3 Menteri), ketentuan cuti yang dapat dicetak; tombol Cuti di halaman Karyawan",
-  "Perbaikan: lampiran pada karyawan / pelamar baru kini tersimpan saat pertama kali disimpan"
+  "Menu baru Absensi Online: karyawan absen masuk / pulang, mengajukan cuti dan mengisi laporan harian dari HP atau PC lewat aplikasi Alief Drive (ikon ABSEN), tanpa program akuntansi",
+  "Setiap karyawan hanya melihat datanya sendiri: time sheet, pengajuan & status cuti, sisa cuti yang dapat diambil; PIN pribadi, satu akun satu HP, terkunci 15 menit setelah 5x PIN salah",
+  "Semua kiriman diperiksa HRD: Terima / Terima semua absen valid / Tolak; absen masuk ke time sheet, pengajuan cuti masuk ke menu Cuti Karyawan",
+  "Kartu akses PDF (PIN awal + kode QR), reset perangkat, aktif / nonaktif akses; opsi wajib GPS, foto selfie dan lokasi kerja (radius)",
+  "Data terbaru dikirim ke HP karyawan otomatis setiap 10 menit lewat folder Google Drive",
+  "Panduan bab 15.7 Absensi online"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.13.exe",
- "signature": "gA58ztGhHhiUJVsJhVzRFfXIxpGThthRtOF/5WDqERLyOu5EiFBdxbeOFcFvhWOF0tW235h01FVH7trKybnNAQ=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.14.exe",
+ "signature": "P/4QSZ1HvmrQQ221464MjmsIUogpdPYDvjUkZDwlq3jthIy9d6QoDZnhsyJv4SJW5XmzCgkxZ9z6Zkk1g9QVBw=="
 }
