@@ -1,15 +1,19 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.0.17",
- "file": "NAVTEK_ACCPRO_Setup_1.0.17.exe",
- "sha256": "663deceb2f1e54b0662f49ff5d7e715a6345eb5f1b97bd97fa6778450df7122b",
- "size": 52957459,
+ "version": "1.0.18",
+ "file": "NAVTEK_ACCPRO_Setup_1.0.18.exe",
+ "sha256": "0eb8a186d951082467c4ec8545a21dd4b2430134f060c23e612810271063dd5f",
+ "size": 53507192,
  "date": "2026-12-17",
  "notes": [
-  "Absensi online kini menyatu di aplikasi Alief Drive sebagai tab Absensi (HP Android, PC, iPhone) - tanpa aplikasi / ikon terpisah",
-  "Petunjuk pemasangan di Absensi Online > Pengaturan dan panduan bab 15.7 diperbarui (Absensi v1.1: baris pertama fungsi doGet)"
+  "Menu baru Pengumuman HRD (SDM & Penggajian): pengumuman, pemberitahuan, surat edaran, memo internal dan undangan untuk karyawan",
+  "Template siap pakai (libur nasional & cuti bersama, jam kerja, THR keagamaan, K3 / APD, tata tertib, undangan rapat, prosedur baru)",
+  "Penerima: seluruh karyawan, bagian / departemen, karyawan tertentu atau ditulis sendiri; nomor surat otomatis saat terbit per jenis & tahun",
+  "PDF berkop perusahaan dengan kode QR, tembusan dan daftar tanda terima; cabut surat dengan alasan; salin sebagai draft baru",
+  "Semua surat tercatat di register (filter jenis / status / tahun) dengan Register PDF dan Excel",
+  "Alief: surat yang diterbitkan dapat langsung dikirim ke Chat tim Alief Drive beserta PDF-nya (perlu AbsensiKode.gs v1.2)"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.17.exe",
- "signature": "/J/vT4KcleS5jpj3ndp9WR4pkBsrZ6+TD2wgLW3tuBYnXGAgapkUgP1JAdvdfkQQLmYAzwLa/HEkuK4SVpsyCw=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.18.exe",
+ "signature": "6VZJ0VyhkVPfcP+ZFBdTce79KgFpMBpbjB/CF1GNAr8dwup6b8F85TNloySwpJcMJfBVTAzt3RKgZD7SVo+WAQ=="
 }
