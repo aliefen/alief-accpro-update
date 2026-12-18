@@ -1,19 +1,16 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.16",
- "file": "ALIEF_ACCPRO_Setup_1.2.16.exe",
- "sha256": "f88a47c4983a50e91c96d32361cc1700b985e2947c420f135f0326a760370fd1",
- "size": 52902078,
- "date": "2026-12-17",
+ "version": "1.2.17",
+ "file": "ALIEF_ACCPRO_Setup_1.2.17.exe",
+ "sha256": "0440a98769d5b074f0d64885966a9693a4ede924e8dd73c7a598a19fdc9190b9",
+ "size": 52914117,
+ "date": "2026-12-18",
  "notes": [
-  "Menu baru Pengumuman HRD (SDM & Penggajian): pengumuman, pemberitahuan, surat edaran, memo internal dan undangan untuk karyawan",
-  "Template siap pakai (libur nasional & cuti bersama, jam kerja, THR keagamaan, K3 / APD, tata tertib, undangan rapat, prosedur baru)",
-  "Penerima: seluruh karyawan, bagian / departemen, karyawan tertentu atau ditulis sendiri; nomor surat otomatis saat terbit per jenis & tahun",
-  "PDF berkop perusahaan dengan kode QR, tembusan dan daftar tanda terima; cabut surat dengan alasan; salin sebagai draft baru",
-  "Semua surat tercatat di register (filter jenis / status / tahun) dengan Register PDF dan Excel",
-  "Alief: surat yang diterbitkan dapat langsung dikirim ke Chat tim Alief Drive beserta PDF-nya (perlu AbsensiKode.gs v1.2)"
+  "Perbaikan: Pengumuman HRD kini terkirim ke Chat tim Alief Drive (sebelumnya tertahan berstatus \"menunggu\" karena permintaan ditolak server Google) - perlu AbsensiKode.gs v1.2.1 di Apps Script Alief Drive",
+  "Surat yang masih menunggu otomatis dikirim ulang saat menu Pengumuman HRD dibuka; Kirim ke chat yang ditekan berkali-kali hanya diposting satu kali",
+  "Bila server menolak, kolom Chat tim menampilkan \"gagal\" beserta alasannya (tidak lagi menunggu tanpa akhir); \"belum tersambung\" bila jaringan belum terhubung"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.16.exe",
- "signature": "B5AntqOETH0XNhLuYZi03bvsVGDcDispiC8Dt6DlYXRMZGO1HbKPeQ+jJriPpmKxJ4QIbL5ZYXJgKvlVS+DCAQ=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.17.exe",
+ "signature": "jDFy3WRIwuLTT5KRt4UmtpDtyEje09hXZZIkbH2xMOgX1Iq2YHR1DKko9ziY0sB9xIK9NyfHqiIvPbaPZP8XBA=="
 }
