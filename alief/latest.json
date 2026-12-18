@@ -1,16 +1,19 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.17",
- "file": "ALIEF_ACCPRO_Setup_1.2.17.exe",
- "sha256": "0440a98769d5b074f0d64885966a9693a4ede924e8dd73c7a598a19fdc9190b9",
- "size": 52914117,
+ "version": "1.2.18",
+ "file": "ALIEF_ACCPRO_Setup_1.2.18.exe",
+ "sha256": "802189a67cfa85ab3309c681529ff221d653ed16421a76129aff09e959c9ceb2",
+ "size": 53376851,
  "date": "2026-12-18",
  "notes": [
-  "Perbaikan: Pengumuman HRD kini terkirim ke Chat tim Alief Drive (sebelumnya tertahan berstatus \"menunggu\" karena permintaan ditolak server Google) - perlu AbsensiKode.gs v1.2.1 di Apps Script Alief Drive",
-  "Surat yang masih menunggu otomatis dikirim ulang saat menu Pengumuman HRD dibuka; Kirim ke chat yang ditekan berkali-kali hanya diposting satu kali",
-  "Bila server menolak, kolom Chat tim menampilkan \"gagal\" beserta alasannya (tidak lagi menunggu tanpa akhir); \"belum tersambung\" bila jaringan belum terhubung"
+  "Menu baru SDM > Tanda Tangan: HRD (dan pejabat lain) memakai tanda tangan sendiri di surat SDM - tidak harus tanda tangan Direktur",
+  "Tanda tangan digambar langsung di layar (mouse / pena / layar sentuh) atau diunggah dari scan / foto; latar kertas dihapus otomatis",
+  "Stempel per penandatangan: tanpa stempel, stempel sendiri (bersih tanpa paraf) atau stempel perusahaan",
+  "Pilihan Penandatangan di Pengumuman HRD, Perjanjian kerja, Paklaring; kolom HRD di formulir cuti terisi tanda tangan HRD saat disetujui",
+  "Tanda tangan pribadi hanya dapat dipakai pemiliknya dan pengguna yang ia izinkan; surat menyimpan tanda tangan saat ditandatangani",
+  "Panduan bab 15.9: Tanda tangan HRD"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.17.exe",
- "signature": "jDFy3WRIwuLTT5KRt4UmtpDtyEje09hXZZIkbH2xMOgX1Iq2YHR1DKko9ziY0sB9xIK9NyfHqiIvPbaPZP8XBA=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.18.exe",
+ "signature": "I6MayVDTNRdiVwaNzK7LnFt8neYW7EM2gSeoiYiyJCdwnDuck32sdq7l66wYqPbU1CJXcyFhEIm7fbYied6IBQ=="
 }

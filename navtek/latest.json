@@ -1,19 +1,19 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.0.18",
- "file": "NAVTEK_ACCPRO_Setup_1.0.18.exe",
- "sha256": "0eb8a186d951082467c4ec8545a21dd4b2430134f060c23e612810271063dd5f",
- "size": 53507192,
- "date": "2026-12-17",
+ "version": "1.0.19",
+ "file": "NAVTEK_ACCPRO_Setup_1.0.19.exe",
+ "sha256": "6493f41f58151278a58acf6b4d3f90be78b0a906315f29ca8bf602493673cf4f",
+ "size": 53986543,
+ "date": "2026-12-18",
  "notes": [
-  "Menu baru Pengumuman HRD (SDM & Penggajian): pengumuman, pemberitahuan, surat edaran, memo internal dan undangan untuk karyawan",
-  "Template siap pakai (libur nasional & cuti bersama, jam kerja, THR keagamaan, K3 / APD, tata tertib, undangan rapat, prosedur baru)",
-  "Penerima: seluruh karyawan, bagian / departemen, karyawan tertentu atau ditulis sendiri; nomor surat otomatis saat terbit per jenis & tahun",
-  "PDF berkop perusahaan dengan kode QR, tembusan dan daftar tanda terima; cabut surat dengan alasan; salin sebagai draft baru",
-  "Semua surat tercatat di register (filter jenis / status / tahun) dengan Register PDF dan Excel",
-  "Alief: surat yang diterbitkan dapat langsung dikirim ke Chat tim Alief Drive beserta PDF-nya (perlu AbsensiKode.gs v1.2)"
+  "Menu baru SDM > Tanda Tangan: HRD (dan pejabat lain) memakai tanda tangan sendiri di surat SDM - tidak harus tanda tangan Direktur",
+  "Tanda tangan digambar langsung di layar (mouse / pena / layar sentuh) atau diunggah dari scan / foto; latar kertas dihapus otomatis",
+  "Stempel per penandatangan: tanpa stempel, stempel sendiri (bersih tanpa paraf) atau stempel perusahaan",
+  "Pilihan Penandatangan di Pengumuman HRD, Perjanjian kerja, Paklaring; kolom HRD di formulir cuti terisi tanda tangan HRD saat disetujui",
+  "Tanda tangan pribadi hanya dapat dipakai pemiliknya dan pengguna yang ia izinkan; surat menyimpan tanda tangan saat ditandatangani",
+  "Panduan bab 15.9: Tanda tangan HRD"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.18.exe",
- "signature": "6VZJ0VyhkVPfcP+ZFBdTce79KgFpMBpbjB/CF1GNAr8dwup6b8F85TNloySwpJcMJfBVTAzt3RKgZD7SVo+WAQ=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.19.exe",
+ "signature": "1d1omj9btFLrkQCfAfDYcDRrkYNgbEGHqDUL2IMLD6otycC6ZR+kHUrcwJFB1mYb64UGBIGH6RBL+80G34j1DA=="
 }
