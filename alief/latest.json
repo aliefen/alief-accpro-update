@@ -1,15 +1,19 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.15",
- "file": "ALIEF_ACCPRO_Setup_1.2.15.exe",
- "sha256": "ecc8dd215ac77c375daa8a2c2e8ca6402ec07789bc62d95776680ea392dd1a3c",
- "size": 52348224,
+ "version": "1.2.16",
+ "file": "ALIEF_ACCPRO_Setup_1.2.16.exe",
+ "sha256": "f88a47c4983a50e91c96d32361cc1700b985e2947c420f135f0326a760370fd1",
+ "size": 52902078,
  "date": "2026-12-17",
  "notes": [
-  "Absensi online kini menyatu di aplikasi Alief Drive sebagai tab Absensi (HP Android, PC, iPhone) - tanpa aplikasi / ikon terpisah",
-  "Petunjuk pemasangan di Absensi Online > Pengaturan dan panduan bab 15.7 diperbarui (Absensi v1.1: baris pertama fungsi doGet)"
+  "Menu baru Pengumuman HRD (SDM & Penggajian): pengumuman, pemberitahuan, surat edaran, memo internal dan undangan untuk karyawan",
+  "Template siap pakai (libur nasional & cuti bersama, jam kerja, THR keagamaan, K3 / APD, tata tertib, undangan rapat, prosedur baru)",
+  "Penerima: seluruh karyawan, bagian / departemen, karyawan tertentu atau ditulis sendiri; nomor surat otomatis saat terbit per jenis & tahun",
+  "PDF berkop perusahaan dengan kode QR, tembusan dan daftar tanda terima; cabut surat dengan alasan; salin sebagai draft baru",
+  "Semua surat tercatat di register (filter jenis / status / tahun) dengan Register PDF dan Excel",
+  "Alief: surat yang diterbitkan dapat langsung dikirim ke Chat tim Alief Drive beserta PDF-nya (perlu AbsensiKode.gs v1.2)"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.15.exe",
- "signature": "ZbfKMH3gpvNgabN/aZ5Q+UsjET1HFQwe3v7ZHxVN76rMnGG5aKZfNFNqpcSQ/okX9EJCFi7OYwjIYYgzL2qMAg=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.16.exe",
+ "signature": "B5AntqOETH0XNhLuYZi03bvsVGDcDispiC8Dt6DlYXRMZGO1HbKPeQ+jJriPpmKxJ4QIbL5ZYXJgKvlVS+DCAQ=="
 }
