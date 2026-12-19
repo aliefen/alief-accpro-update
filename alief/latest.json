@@ -1,19 +1,20 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.18",
- "file": "ALIEF_ACCPRO_Setup_1.2.18.exe",
- "sha256": "802189a67cfa85ab3309c681529ff221d653ed16421a76129aff09e959c9ceb2",
- "size": 53376851,
- "date": "2026-12-18",
+ "version": "1.2.19",
+ "file": "ALIEF_ACCPRO_Setup_1.2.19.exe",
+ "sha256": "136f285c4a0b3fa05bbb0b1ade1b512b575254b99dea623b927a9ea1a47a1de9",
+ "size": 54465386,
+ "date": "2026-12-19",
  "notes": [
-  "Menu baru SDM > Tanda Tangan: HRD (dan pejabat lain) memakai tanda tangan sendiri di surat SDM - tidak harus tanda tangan Direktur",
-  "Tanda tangan digambar langsung di layar (mouse / pena / layar sentuh) atau diunggah dari scan / foto; latar kertas dihapus otomatis",
-  "Stempel per penandatangan: tanpa stempel, stempel sendiri (bersih tanpa paraf) atau stempel perusahaan",
-  "Pilihan Penandatangan di Pengumuman HRD, Perjanjian kerja, Paklaring; kolom HRD di formulir cuti terisi tanda tangan HRD saat disetujui",
-  "Tanda tangan pribadi hanya dapat dipakai pemiliknya dan pengguna yang ia izinkan; surat menyimpan tanda tangan saat ditandatangani",
-  "Panduan bab 15.9: Tanda tangan HRD"
+  "Menu baru Keuangan > Subkon & PO: Purchase Order / Work Order / SPK untuk subkontraktor dengan nomor otomatis dan PDF",
+  "Simpan penawaran subkon (nomor, nilai, file) dan invoice subkon (DPP, PPN, PPh, faktur pajak, jatuh tempo, file)",
+  "Catat pembayaran subkon: otomatis menjadi Kas Keluar (biaya subkon, PPN Masukan, PPh dipotong, proyek) atau ditautkan ke transaksi yang sudah ada",
+  "Status pekerjaan (progres, BAST) dan status pembayaran (belum ditagih, sebagian, lunas, terlambat), sisa utang subkon, rekap tagihan, register PDF dan Excel",
+  "Absensi Online: karyawan dapat absen dari perangkat mana pun dengan ID Karyawan + PIN; pilihan 'Ingat saya' untuk HP bersama",
+  "Absensi Online: koreksi tanggal / jam saat lupa absen (wajib alasan, batas hari diatur HRD); absen yang diubah ditandai dan tidak pernah diterima otomatis",
+  "Panduan bab 16: Subkon & PO / WO; bab 15.7 diperbarui"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.18.exe",
- "signature": "I6MayVDTNRdiVwaNzK7LnFt8neYW7EM2gSeoiYiyJCdwnDuck32sdq7l66wYqPbU1CJXcyFhEIm7fbYied6IBQ=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.19.exe",
+ "signature": "UFdlRCwl6jY4eKshV0ABGxojwYa5hAFbdtt7FClGS1EwmCJH+7pA96YDN9PPgfbQVWIkp/43uJnNlXfxN7KMDg=="
 }
