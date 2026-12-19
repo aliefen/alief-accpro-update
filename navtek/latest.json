@@ -1,20 +1,19 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.0.20",
- "file": "NAVTEK_ACCPRO_Setup_1.0.20.exe",
- "sha256": "49bb9f0ddea6e47bf01ff66b310be4b464baa9680124f6e1b2fc5b8972ff8a17",
- "size": 55217105,
+ "version": "1.0.21",
+ "file": "NAVTEK_ACCPRO_Setup_1.0.21.exe",
+ "sha256": "dc11be77362c3272444f4a0fd2e439ffb41edfb58830ff00b2f1de21b49a4bc5",
+ "size": 56078730,
  "date": "2026-12-19",
  "notes": [
-  "Menu baru Keuangan > Subkon & PO: Purchase Order / Work Order / SPK untuk subkontraktor dengan nomor otomatis dan PDF",
-  "Simpan penawaran subkon (nomor, nilai, file) dan invoice subkon (DPP, PPN, PPh, faktur pajak, jatuh tempo, file)",
-  "Catat pembayaran subkon: otomatis menjadi Kas Keluar (biaya subkon, PPN Masukan, PPh dipotong, proyek) atau ditautkan ke transaksi yang sudah ada",
-  "Status pekerjaan (progres, BAST) dan status pembayaran (belum ditagih, sebagian, lunas, terlambat), sisa utang subkon, rekap tagihan, register PDF dan Excel",
-  "Absensi Online: karyawan dapat absen dari perangkat mana pun dengan ID Karyawan + PIN; pilihan 'Ingat saya' untuk HP bersama",
-  "Absensi Online: koreksi tanggal / jam saat lupa absen (wajib alasan, batas hari diatur HRD); absen yang diubah ditandai dan tidak pernah diterima otomatis",
-  "Panduan bab 16: Subkon & PO / WO; bab 15.7 diperbarui"
+  "Menu baru SDM > Company Profile: profil perusahaan untuk klien, satu per perusahaan, semua bagian dapat diedit",
+  "Pengalaman proyek diambil dari List Project atau ditambah manual (kategori, class, owner / scope, tahun), dikelompokkan per klien",
+  "Foto dan dokumen pendukung (foto, gambar, halaman PDF) per bagian dan per proyek; proyek berfoto tampil di Selected works",
+  "Impor company profile lama dari Word (.docx): teks, angka, layanan, nilai, legalitas, alat & software, tabel proyek, foto",
+  "Buat PDF dan Word (.docx) bergaya modern: sampul foto penuh, daftar isi, halaman pembatas, tabel proyek, portofolio, kontak; 6 tema warna",
+  "Panduan bab 17: Company Profile"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.20.exe",
- "signature": "KnZWVEEERYwq12VRA2XPRQOJs/d/9zsmlu6PPYPcP6ruLxrbDHT6M6Ud8Q4lTUrct/GAv/XfcHuzdwb8CYoCBQ=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.21.exe",
+ "signature": "AD0fvjD87xxHoYHk33vhLqRfqh2TshMry9Qy7vmsCPej9IjFWO0SKzPhVO6rlegpqljAa7RJ5/tsGb73U3VtBQ=="
 }
