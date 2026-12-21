@@ -1,19 +1,18 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.20",
- "file": "ALIEF_ACCPRO_Setup_1.2.20.exe",
- "sha256": "1738df310d60c5102957f1862d7a1a539ff3f7ec8d2abfa06949a17665f339fa",
- "size": 55310241,
- "date": "2026-12-19",
+ "version": "1.2.21",
+ "file": "ALIEF_ACCPRO_Setup_1.2.21.exe",
+ "sha256": "19cc6c7a3686e625e441a0a042430d18df0ab9e8c8b262898f835440361c3b94",
+ "size": 55298843,
+ "date": "2026-12-21",
  "notes": [
-  "Menu baru SDM > Company Profile: profil perusahaan untuk klien, satu per perusahaan, semua bagian dapat diedit",
-  "Pengalaman proyek diambil dari List Project atau ditambah manual (kategori, class, owner / scope, tahun), dikelompokkan per klien",
-  "Foto dan dokumen pendukung (foto, gambar, halaman PDF) per bagian dan per proyek; proyek berfoto tampil di Selected works",
-  "Impor company profile lama dari Word (.docx): teks, angka, layanan, nilai, legalitas, alat & software, tabel proyek, foto",
-  "Buat PDF dan Word (.docx) bergaya modern: sampul foto penuh, daftar isi, halaman pembatas, tabel proyek, portofolio, kontak; 6 tema warna",
-  "Panduan bab 17: Company Profile"
+  "Invoice: file PO / WO / SPK yang terlampir di proyek otomatis ikut di belakang print-out / PDF invoice (juga invoice lama)",
+  "Semua file PO / WO / SPK proyek ikut dicetak, file utama paling depan; file Word / Excel dilaporkan karena tidak dapat digabung",
+  "Centang 'Sertakan file WO / PO' di formulir invoice untuk mematikannya per invoice",
+  "Absensi Online: pesan versi server diperbarui (AbsensiKode.gs v1.4)",
+  "Panduan bab 18"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.20.exe",
- "signature": "si3oVzXBMxZlvqUWNyOKI2peoZKG8/2vCjI2QXYi1ZVUbufJCxyske5Ive+Ww08135/cDpgYAClavDlv48owBA=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.21.exe",
+ "signature": "tz/Qxv+AymlNteoKYv8Vo6o4hCn+wrgMDqxZLLcerZKT9OeKD2eXUw0VPz9AmFwOZK9+C/1DjVHI7la5Un8YDg=="
 }

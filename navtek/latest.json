@@ -1,19 +1,18 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.0.21",
- "file": "NAVTEK_ACCPRO_Setup_1.0.21.exe",
- "sha256": "dc11be77362c3272444f4a0fd2e439ffb41edfb58830ff00b2f1de21b49a4bc5",
- "size": 56078730,
- "date": "2026-12-19",
+ "version": "1.0.22",
+ "file": "NAVTEK_ACCPRO_Setup_1.0.22.exe",
+ "sha256": "eefa7c8fb694148b3021368d48953fafba21de68302c8257cc8edf57e3a18e0f",
+ "size": 56092188,
+ "date": "2026-12-21",
  "notes": [
-  "Menu baru SDM > Company Profile: profil perusahaan untuk klien, satu per perusahaan, semua bagian dapat diedit",
-  "Pengalaman proyek diambil dari List Project atau ditambah manual (kategori, class, owner / scope, tahun), dikelompokkan per klien",
-  "Foto dan dokumen pendukung (foto, gambar, halaman PDF) per bagian dan per proyek; proyek berfoto tampil di Selected works",
-  "Impor company profile lama dari Word (.docx): teks, angka, layanan, nilai, legalitas, alat & software, tabel proyek, foto",
-  "Buat PDF dan Word (.docx) bergaya modern: sampul foto penuh, daftar isi, halaman pembatas, tabel proyek, portofolio, kontak; 6 tema warna",
-  "Panduan bab 17: Company Profile"
+  "Invoice: file PO / WO / SPK yang terlampir di proyek otomatis ikut di belakang print-out / PDF invoice (juga invoice lama)",
+  "Semua file PO / WO / SPK proyek ikut dicetak, file utama paling depan; file Word / Excel dilaporkan karena tidak dapat digabung",
+  "Centang 'Sertakan file WO / PO' di formulir invoice untuk mematikannya per invoice",
+  "Absensi Online: pesan versi server diperbarui (AbsensiKode.gs v1.4)",
+  "Panduan bab 18"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.21.exe",
- "signature": "AD0fvjD87xxHoYHk33vhLqRfqh2TshMry9Qy7vmsCPej9IjFWO0SKzPhVO6rlegpqljAa7RJ5/tsGb73U3VtBQ=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.22.exe",
+ "signature": "TPx2gDhv5491GVdlhKTxUCCLlV0Yebr4wzh8NiqyLITTU5HGG4SmP8jDh4qRqk+Wy2NMNxDk60V6DIoCapFbCg=="
 }
