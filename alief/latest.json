@@ -1,18 +1,19 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.21",
- "file": "ALIEF_ACCPRO_Setup_1.2.21.exe",
- "sha256": "19cc6c7a3686e625e441a0a042430d18df0ab9e8c8b262898f835440361c3b94",
- "size": 55298843,
- "date": "2026-12-21",
+ "version": "1.2.22",
+ "file": "ALIEF_ACCPRO_Setup_1.2.22.exe",
+ "sha256": "50fd4535ffbd44da2b8864ae8a71f99028c333a1b6ec0ac9ab35c40793659312",
+ "size": 55401722,
+ "date": "2026-12-23",
  "notes": [
-  "Invoice: file PO / WO / SPK yang terlampir di proyek otomatis ikut di belakang print-out / PDF invoice (juga invoice lama)",
-  "Semua file PO / WO / SPK proyek ikut dicetak, file utama paling depan; file Word / Excel dilaporkan karena tidak dapat digabung",
-  "Centang 'Sertakan file WO / PO' di formulir invoice untuk mematikannya per invoice",
-  "Absensi Online: pesan versi server diperbarui (AbsensiKode.gs v1.4)",
-  "Panduan bab 18"
+  "Absensi Online: karyawan dapat mengajukan IZIN (ambil rapor, berobat, urusan keluarga, lainnya) dengan alasan yang diketik dan lampiran",
+  "Bentuk izin: datang terlambat, keluar lalu kembali, pulang lebih awal, atau tidak masuk kerja",
+  "HRD menyetujui / menolak dan menentukan pengaruhnya: dibayar, tidak dibayar, potong cuti tahunan, sakit, atau tanpa upah - time sheet, saldo cuti dan gaji mengikuti",
+  "Tab baru Rekap izin, dan pemberitahuan di program bila ada izin baru menunggu",
+  "Memerlukan AbsensiKode.gs dan Absensi.html v1.5 di Alief Drive",
+  "Panduan bab 15.7"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.21.exe",
- "signature": "tz/Qxv+AymlNteoKYv8Vo6o4hCn+wrgMDqxZLLcerZKT9OeKD2eXUw0VPz9AmFwOZK9+C/1DjVHI7la5Un8YDg=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.22.exe",
+ "signature": "GJoVvSQJ3jxNkgo49MYRntu/O/szzsnR+1gg6kiAwmxMyjk2fpjU+1x0T36lxH+t+AQHDqbi73s8o74kvmRBCg=="
 }
