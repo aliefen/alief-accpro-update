@@ -1,19 +1,19 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.22",
- "file": "ALIEF_ACCPRO_Setup_1.2.22.exe",
- "sha256": "50fd4535ffbd44da2b8864ae8a71f99028c333a1b6ec0ac9ab35c40793659312",
- "size": 55401722,
+ "version": "1.2.23",
+ "file": "ALIEF_ACCPRO_Setup_1.2.23.exe",
+ "sha256": "8fec3e627e0b6bd3d952e1856216506f43ad5fef9a51e6efa999678ab4e9e3fc",
+ "size": 55745260,
  "date": "2026-12-23",
  "notes": [
-  "Absensi Online: karyawan dapat mengajukan IZIN (ambil rapor, berobat, urusan keluarga, lainnya) dengan alasan yang diketik dan lampiran",
-  "Bentuk izin: datang terlambat, keluar lalu kembali, pulang lebih awal, atau tidak masuk kerja",
-  "HRD menyetujui / menolak dan menentukan pengaruhnya: dibayar, tidak dibayar, potong cuti tahunan, sakit, atau tanpa upah - time sheet, saldo cuti dan gaji mengikuti",
-  "Tab baru Rekap izin, dan pemberitahuan di program bila ada izin baru menunggu",
-  "Memerlukan AbsensiKode.gs dan Absensi.html v1.5 di Alief Drive",
-  "Panduan bab 15.7"
+  "Subkon & PO: terima penawaran subkon, bandingkan, setujui dengan harga final, lalu terbitkan PO / WO dari penawaran itu",
+  "Nilai PO dari penawaran dikunci sama dengan harga final yang disetujui; persetujuan dapat dibatasi untuk administrator",
+  "Tab Invoice subkon dan Pembayaran & bukti: file invoice, bukti transfer dan bukti potong PPh, dengan tanda bila belum ada",
+  "Semua file otomatis diarsipkan per PO di folder SUBKON & PO, dan dapat digabung menjadi satu PDF (Berkas lengkap)",
+  "Perbaikan: status PO tidak lagi kembali ke draft bila disimpan setelah diterbitkan",
+  "Panduan bab 16"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.22.exe",
- "signature": "GJoVvSQJ3jxNkgo49MYRntu/O/szzsnR+1gg6kiAwmxMyjk2fpjU+1x0T36lxH+t+AQHDqbi73s8o74kvmRBCg=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.23.exe",
+ "signature": "cJYhQzfJONXadDHPtCkPJ9wVG0u6AoGVYBlVl0x+5/RInCVJ74/ST0ddj33EeGo1bTe73xtXvU4yZjg5lTweCA=="
 }

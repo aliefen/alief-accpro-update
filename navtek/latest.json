@@ -1,19 +1,19 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.0.23",
- "file": "NAVTEK_ACCPRO_Setup_1.0.23.exe",
- "sha256": "7f66565915f5f6529d1d6b36ac379fd5a6134b16ec3d29edbbde3a34b112cd94",
- "size": 56161149,
+ "version": "1.0.24",
+ "file": "NAVTEK_ACCPRO_Setup_1.0.24.exe",
+ "sha256": "35d928afd66eac88cdc4c56674fa9779a3997ba5ac2c1bce2c47f64f925a7202",
+ "size": 56514223,
  "date": "2026-12-23",
  "notes": [
-  "Absensi Online: karyawan dapat mengajukan IZIN (ambil rapor, berobat, urusan keluarga, lainnya) dengan alasan yang diketik dan lampiran",
-  "Bentuk izin: datang terlambat, keluar lalu kembali, pulang lebih awal, atau tidak masuk kerja",
-  "HRD menyetujui / menolak dan menentukan pengaruhnya: dibayar, tidak dibayar, potong cuti tahunan, sakit, atau tanpa upah - time sheet, saldo cuti dan gaji mengikuti",
-  "Tab baru Rekap izin, dan pemberitahuan di program bila ada izin baru menunggu",
-  "Memerlukan AbsensiKode.gs dan Absensi.html v1.5 di Alief Drive",
-  "Panduan bab 15.7"
+  "Subkon & PO: terima penawaran subkon, bandingkan, setujui dengan harga final, lalu terbitkan PO / WO dari penawaran itu",
+  "Nilai PO dari penawaran dikunci sama dengan harga final yang disetujui; persetujuan dapat dibatasi untuk administrator",
+  "Tab Invoice subkon dan Pembayaran & bukti: file invoice, bukti transfer dan bukti potong PPh, dengan tanda bila belum ada",
+  "Semua file otomatis diarsipkan per PO di folder SUBKON & PO, dan dapat digabung menjadi satu PDF (Berkas lengkap)",
+  "Perbaikan: status PO tidak lagi kembali ke draft bila disimpan setelah diterbitkan",
+  "Panduan bab 16"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.23.exe",
- "signature": "xrpeJetfd14CzDi3MxkVPfbhjZKh+ctQTAOKrOv34uBRpvNS/5znQ/0Yyhjm/8cu3XUxzD4kRrvto85QgS+qDA=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.24.exe",
+ "signature": "iLcrXcb5dif5X14y4MhNVUYxVj41y9F6uykYeFH27gxoxL0bpvl6UfRwNN7W0hpMfHOWG4TrDe8IER+gQFIGAQ=="
 }
