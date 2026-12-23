@@ -1,19 +1,19 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.23",
- "file": "ALIEF_ACCPRO_Setup_1.2.23.exe",
- "sha256": "8fec3e627e0b6bd3d952e1856216506f43ad5fef9a51e6efa999678ab4e9e3fc",
- "size": 55745260,
+ "version": "1.2.24",
+ "file": "ALIEF_ACCPRO_Setup_1.2.24.exe",
+ "sha256": "e2fa84c22cd88e7dd9e798615773852ad2da93e846874a9a85a2ecf28fa1f40f",
+ "size": 55974630,
  "date": "2026-12-23",
  "notes": [
-  "Subkon & PO: terima penawaran subkon, bandingkan, setujui dengan harga final, lalu terbitkan PO / WO dari penawaran itu",
-  "Nilai PO dari penawaran dikunci sama dengan harga final yang disetujui; persetujuan dapat dibatasi untuk administrator",
-  "Tab Invoice subkon dan Pembayaran & bukti: file invoice, bukti transfer dan bukti potong PPh, dengan tanda bila belum ada",
-  "Semua file otomatis diarsipkan per PO di folder SUBKON & PO, dan dapat digabung menjadi satu PDF (Berkas lengkap)",
-  "Perbaikan: status PO tidak lagi kembali ke draft bila disimpan setelah diterbitkan",
-  "Panduan bab 16"
+  "Invoice: tanda tangan, stempel dan nama jelas perusahaan di kolom vendor PO / WO klien - letaknya diusulkan otomatis, cukup diperiksa dan diklik sekali per PO",
+  "Invoice: pilihan Pakai e-Meterai per invoice, lewat akun meterai-elektronik.com perusahaan",
+  "Program menyiapkan PDF sesuai syarat situs, membuka situsnya, lalu mengambil sendiri hasil bermeterai dari folder Downloads",
+  "Kolom e-Meterai di daftar invoice: Menunggu, Bermeterai, Perlu baru",
+  "Perbaikan: file PO / WO yang dilampirkan setelah invoice disimpan sekarang ikut tercetak",
+  "Panduan bab 18"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.23.exe",
- "signature": "cJYhQzfJONXadDHPtCkPJ9wVG0u6AoGVYBlVl0x+5/RInCVJ74/ST0ddj33EeGo1bTe73xtXvU4yZjg5lTweCA=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.24.exe",
+ "signature": "TieM8TcRhoJCrB8IdvBByfoM3/WMlMm6flK3yxmbfG96aJgTq3RJ3WQhdZ7LU++hNvLNTz3ewJ34Wwv3TAm/BQ=="
 }

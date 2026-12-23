@@ -1,19 +1,19 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.0.24",
- "file": "NAVTEK_ACCPRO_Setup_1.0.24.exe",
- "sha256": "35d928afd66eac88cdc4c56674fa9779a3997ba5ac2c1bce2c47f64f925a7202",
- "size": 56514223,
+ "version": "1.0.25",
+ "file": "NAVTEK_ACCPRO_Setup_1.0.25.exe",
+ "sha256": "30798e5e3570597a97b5e38733945df43a72a2927732238d46e28839dfcf1d81",
+ "size": 56726254,
  "date": "2026-12-23",
  "notes": [
-  "Subkon & PO: terima penawaran subkon, bandingkan, setujui dengan harga final, lalu terbitkan PO / WO dari penawaran itu",
-  "Nilai PO dari penawaran dikunci sama dengan harga final yang disetujui; persetujuan dapat dibatasi untuk administrator",
-  "Tab Invoice subkon dan Pembayaran & bukti: file invoice, bukti transfer dan bukti potong PPh, dengan tanda bila belum ada",
-  "Semua file otomatis diarsipkan per PO di folder SUBKON & PO, dan dapat digabung menjadi satu PDF (Berkas lengkap)",
-  "Perbaikan: status PO tidak lagi kembali ke draft bila disimpan setelah diterbitkan",
-  "Panduan bab 16"
+  "Invoice: tanda tangan, stempel dan nama jelas perusahaan di kolom vendor PO / WO klien - letaknya diusulkan otomatis, cukup diperiksa dan diklik sekali per PO",
+  "Invoice: pilihan Pakai e-Meterai per invoice, lewat akun meterai-elektronik.com perusahaan",
+  "Program menyiapkan PDF sesuai syarat situs, membuka situsnya, lalu mengambil sendiri hasil bermeterai dari folder Downloads",
+  "Kolom e-Meterai di daftar invoice: Menunggu, Bermeterai, Perlu baru",
+  "Perbaikan: file PO / WO yang dilampirkan setelah invoice disimpan sekarang ikut tercetak",
+  "Panduan bab 18"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.24.exe",
- "signature": "iLcrXcb5dif5X14y4MhNVUYxVj41y9F6uykYeFH27gxoxL0bpvl6UfRwNN7W0hpMfHOWG4TrDe8IER+gQFIGAQ=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.25.exe",
+ "signature": "elt33d9TcxnRO8pkQnXN+rWDqo54KWEVLuadYeRypfDMrv8s3KqcPLfNNVZaQb72/hfiwZep6nkWmE7Bgz+VAg=="
 }
