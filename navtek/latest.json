@@ -1,19 +1,17 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.0.25",
- "file": "NAVTEK_ACCPRO_Setup_1.0.25.exe",
- "sha256": "30798e5e3570597a97b5e38733945df43a72a2927732238d46e28839dfcf1d81",
- "size": 56726254,
- "date": "2026-12-23",
+ "version": "1.0.26",
+ "file": "NAVTEK_ACCPRO_Setup_1.0.26.exe",
+ "sha256": "6555ffc17da085f795e8fce6acb2542927b950ecd58d9ba1c2d7518c922a57b2",
+ "size": 56713663,
+ "date": "2026-12-29",
  "notes": [
-  "Invoice: tanda tangan, stempel dan nama jelas perusahaan di kolom vendor PO / WO klien - letaknya diusulkan otomatis, cukup diperiksa dan diklik sekali per PO",
-  "Invoice: pilihan Pakai e-Meterai per invoice, lewat akun meterai-elektronik.com perusahaan",
-  "Program menyiapkan PDF sesuai syarat situs, membuka situsnya, lalu mengambil sendiri hasil bermeterai dari folder Downloads",
-  "Kolom e-Meterai di daftar invoice: Menunggu, Bermeterai, Perlu baru",
-  "Perbaikan: file PO / WO yang dilampirkan setelah invoice disimpan sekarang ikut tercetak",
-  "Panduan bab 18"
+  "Perjanjian kerja: klausul kenaikan upah / tunjangan tanpa adendum pada Pasal 4 (bisa dimatikan per perjanjian)",
+  "PKWTT: istilah Mulai bekerja diganti Efektif mulai tanggal",
+  "PKWTT untuk karyawan yang sudah bekerja tidak lagi mengubah tanggal masuknya",
+  "Panduan bab 15.3"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.25.exe",
- "signature": "elt33d9TcxnRO8pkQnXN+rWDqo54KWEVLuadYeRypfDMrv8s3KqcPLfNNVZaQb72/hfiwZep6nkWmE7Bgz+VAg=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.0.26.exe",
+ "signature": "ISzr8veyu3HcVE2HokZZeK6deqncDi5GpC5JlzdhCyWht6b+uadv/mcLrKbyEK8HZTZ43p34calrv6FVpsRbDA=="
 }

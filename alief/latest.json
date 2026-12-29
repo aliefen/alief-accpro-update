@@ -1,19 +1,17 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.24",
- "file": "ALIEF_ACCPRO_Setup_1.2.24.exe",
- "sha256": "e2fa84c22cd88e7dd9e798615773852ad2da93e846874a9a85a2ecf28fa1f40f",
- "size": 55974630,
- "date": "2026-12-23",
+ "version": "1.2.25",
+ "file": "ALIEF_ACCPRO_Setup_1.2.25.exe",
+ "sha256": "cf880126e126577662d46c07533d18363d6be974176b60143fd8d6e33eb40656",
+ "size": 55993900,
+ "date": "2026-12-29",
  "notes": [
-  "Invoice: tanda tangan, stempel dan nama jelas perusahaan di kolom vendor PO / WO klien - letaknya diusulkan otomatis, cukup diperiksa dan diklik sekali per PO",
-  "Invoice: pilihan Pakai e-Meterai per invoice, lewat akun meterai-elektronik.com perusahaan",
-  "Program menyiapkan PDF sesuai syarat situs, membuka situsnya, lalu mengambil sendiri hasil bermeterai dari folder Downloads",
-  "Kolom e-Meterai di daftar invoice: Menunggu, Bermeterai, Perlu baru",
-  "Perbaikan: file PO / WO yang dilampirkan setelah invoice disimpan sekarang ikut tercetak",
-  "Panduan bab 18"
+  "Perjanjian kerja: klausul kenaikan upah / tunjangan tanpa adendum pada Pasal 4 (bisa dimatikan per perjanjian)",
+  "PKWTT: istilah Mulai bekerja diganti Efektif mulai tanggal",
+  "PKWTT untuk karyawan yang sudah bekerja tidak lagi mengubah tanggal masuknya",
+  "Panduan bab 15.3"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.24.exe",
- "signature": "TieM8TcRhoJCrB8IdvBByfoM3/WMlMm6flK3yxmbfG96aJgTq3RJ3WQhdZ7LU++hNvLNTz3ewJ34Wwv3TAm/BQ=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.25.exe",
+ "signature": "nhW/Bllfx0SpyGRbpks/8j1wQeRsvgyovMpykbm1KabzxFQsY3tx2OwXikhqj8puQ0qnxCB89xQmhIxYzM6YCw=="
 }
