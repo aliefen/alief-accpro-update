@@ -1,19 +1,18 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.1.0",
- "file": "NAVTEK_ACCPRO_Setup_1.1.0.exe",
- "sha256": "bb2fb17a2089d76b820f7b54239eb15cde1ca29f032fe8f70534ffae5843e3c0",
- "size": 55138438,
+ "version": "1.1.1",
+ "file": "NAVTEK_ACCPRO_Setup_1.1.1.exe",
+ "sha256": "6aca1c78fb226225bf942f2fdf47e396e0c05a5e5a19bfed1669819f25a70e6b",
+ "size": 55562174,
  "date": "2026-12-31",
  "notes": [
-  "Tampilan baru: warna cerah, huruf modern lebih kecil, layar kerja lebih lega; A- / A+ untuk ukuran huruf, Ctrl+B menciutkan menu kiri",
-  "Quotation: baris Child scope dan Child lainnya",
-  "Invoice: nilai awal dan discount tercetak di invoice; ruang tanda tangan lebih tinggi untuk materai tempel",
-  "Time sheet: semua karyawan aktif, yang tidak aktif tidak tampil; peringatan dan perbaikan tanggal masuk",
-  "Perjanjian kerja tidak lagi mengubah tanggal masuk karyawan yang sudah bekerja",
-  "Menu Company Profile di bawah penggajian; panduan bab 19"
+  "Menu baru Monitoring Termin: termin setiap proyek yang sudah / belum di-invoice dan status pembayarannya, dengan laporan PDF dan Excel",
+  "Roda mouse hanya menggulung layar; angka, tanggal dan pilihan dropdown tidak lagi berubah tanpa disadari",
+  "Invoice: Jumlah tagihan = Nilai awal - Discount dihitung otomatis, tetap bisa diketik sendiri",
+  "Formulir invoice tidak lagi melebar keluar layar bila nama file WO / PO panjang",
+  "Nama termin yang diketik sendiri di proyek (DP, Retensi, 6th) kini terpakai di invoice"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.1.0.exe",
- "signature": "qhj6LYfHb+lDj9UfEJ6P/Jnw8R45RdxlR6zjOPBtIvCUBFg6LURs2/L/E2QFsf9/XgZYDSTr66cBcGbOl/BFCA=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.1.1.exe",
+ "signature": "YpC0aKFtXa5VI1dKtx6AuwD2/R30zkBPU7c/LYzFOcvuYpeBIw3o/NmkTBi6iDZ5TCIZiDKwEHAB06Sgu5EFAw=="
 }
