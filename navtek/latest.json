@@ -1,18 +1,19 @@
 {
  "product": "NAVTEK_ACCPRO",
  "kind": "update",
- "version": "1.1.1",
- "file": "NAVTEK_ACCPRO_Setup_1.1.1.exe",
- "sha256": "6aca1c78fb226225bf942f2fdf47e396e0c05a5e5a19bfed1669819f25a70e6b",
- "size": 55562174,
+ "version": "1.1.2",
+ "file": "NAVTEK_ACCPRO_Setup_1.1.2.exe",
+ "sha256": "b4424717adaaad8120f60685646411433219e613eb31f21d5ab5d0c9b43d21dc",
+ "size": 55766330,
  "date": "2026-12-31",
  "notes": [
+  "Cuti bersama dihitung hari kerja biasa (masuk kerja bukan lembur), mulai Desember 2026; tiap tanggal bisa diatur lewat tombol Hari libur di Time Sheet",
+  "Lembur baru dihitung bila datang lebih awal / pulang lebih lambat minimal 60 menit (batas dan pembulatan bisa diatur di Aturan Gaji)",
+  "Sabtu: pulang lewat beberapa menit dari 12:00 tidak lagi kehilangan 1 jam kerja",
+  "Time Sheet: KET KERJA = hari kerja biasa untuk satu karyawan pada tanggal libur; pilihan auto tampil dengan benar",
   "Menu baru Monitoring Termin: termin setiap proyek yang sudah / belum di-invoice dan status pembayarannya, dengan laporan PDF dan Excel",
-  "Roda mouse hanya menggulung layar; angka, tanggal dan pilihan dropdown tidak lagi berubah tanpa disadari",
-  "Invoice: Jumlah tagihan = Nilai awal - Discount dihitung otomatis, tetap bisa diketik sendiri",
-  "Formulir invoice tidak lagi melebar keluar layar bila nama file WO / PO panjang",
-  "Nama termin yang diketik sendiri di proyek (DP, Retensi, 6th) kini terpakai di invoice"
+  "Roda mouse hanya menggulung layar; angka, tanggal dan pilihan dropdown tidak lagi berubah tanpa disadari"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.1.1.exe",
- "signature": "YpC0aKFtXa5VI1dKtx6AuwD2/R30zkBPU7c/LYzFOcvuYpeBIw3o/NmkTBi6iDZ5TCIZiDKwEHAB06Sgu5EFAw=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/navtek/NAVTEK_ACCPRO_Setup_1.1.2.exe",
+ "signature": "mbIkwdLn9+aCvqwo/T2h2Dq2NBvdJF2xCTANyJEzV+kBvZSObE1o/j2WUyqLLjBpZHaVjuR7nYmMBFddVjkoBw=="
 }
