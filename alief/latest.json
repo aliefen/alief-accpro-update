@@ -1,17 +1,19 @@
 {
  "product": "ALIEF_ACCPRO",
  "kind": "update",
- "version": "1.2.25",
- "file": "ALIEF_ACCPRO_Setup_1.2.25.exe",
- "sha256": "cf880126e126577662d46c07533d18363d6be974176b60143fd8d6e33eb40656",
- "size": 55993900,
- "date": "2026-12-29",
+ "version": "1.3.0",
+ "file": "ALIEF_ACCPRO_Setup_1.3.0.exe",
+ "sha256": "e76f03fda0a2755992ae1fa832d2b23f6b065591f133acc5ae5c65453a85770a",
+ "size": 54633812,
+ "date": "2026-12-31",
  "notes": [
-  "Perjanjian kerja: klausul kenaikan upah / tunjangan tanpa adendum pada Pasal 4 (bisa dimatikan per perjanjian)",
-  "PKWTT: istilah Mulai bekerja diganti Efektif mulai tanggal",
-  "PKWTT untuk karyawan yang sudah bekerja tidak lagi mengubah tanggal masuknya",
-  "Panduan bab 15.3"
+  "Tampilan baru: warna cerah, huruf modern lebih kecil, layar kerja lebih lega; A- / A+ untuk ukuran huruf, Ctrl+B menciutkan menu kiri",
+  "Quotation: baris Child scope dan Child lainnya",
+  "Invoice: nilai awal dan discount tercetak di invoice; ruang tanda tangan lebih tinggi untuk materai tempel",
+  "Time sheet: semua karyawan aktif, yang tidak aktif tidak tampil; peringatan dan perbaikan tanggal masuk",
+  "Perjanjian kerja tidak lagi mengubah tanggal masuk karyawan yang sudah bekerja",
+  "Menu Company Profile di bawah penggajian; panduan bab 19"
  ],
- "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.2.25.exe",
- "signature": "nhW/Bllfx0SpyGRbpks/8j1wQeRsvgyovMpykbm1KabzxFQsY3tx2OwXikhqj8puQ0qnxCB89xQmhIxYzM6YCw=="
+ "url": "https://raw.githubusercontent.com/aliefen/alief-accpro-update/main/alief/ALIEF_ACCPRO_Setup_1.3.0.exe",
+ "signature": "zXAl4NPQodAGYpufF0XX/0lFHoeK+HQ+8dBRj+Y139DW7hXS3/2/+pI1g/nyg/AvYTDc8SSZVe57EvqjjJzfCg=="
 }
